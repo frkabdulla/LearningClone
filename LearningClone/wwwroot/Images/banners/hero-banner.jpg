@@ -1,0 +1,6 @@
+﻿namespace LearningClone.wwwroot.Images.banners
+{
+    public class hero_banner
+    {
+    }
+}

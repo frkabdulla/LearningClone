@@ -1,0 +1,60 @@
+﻿@model List<LearningClone.Models.Course>
+
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<div class="container mt-5">
+
+    <h2 class="mb-4">Popular Courses</h2>
+
+    <div class="row">
+
+        @foreach (var course in Model)
+        {
+            <div class="col-lg-4 col-md-6 mb-4">
+
+                <div class="card shadow-sm h-100">
+
+                    <img src="https://placehold.co/600x350?text=@course.Title"
+                         class="card-img-top"
+                         alt="@course.Title">
+
+                    <div class="card-body">
+
+                        <h5>@course.Title</h5>
+
+                        <p class="text-muted">
+                            @course.Description
+                        </p>
+
+                        <p>
+                            <strong>Duration:</strong> @course.Duration
+                        </p>
+
+                        <p>
+                            <strong>Level:</strong> @course.Level
+                        </p>
+
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+
+                        <a asp-action="Details"
+                           asp-route-id="@course.Id"
+                           class="btn btn-primary w-100">
+
+                            Start Learning
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>

@@ -1,0 +1,38 @@
+﻿@model LearningClone.Models.Course
+
+@{
+    ViewData["Title"] = "Course Details";
+}
+
+<div class="container mt-5">
+
+    <h2>@Model.Title</h2>
+
+    <hr />
+
+    <div class="ratio ratio-16x9 mb-4">
+
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                allowfullscreen>
+        </iframe>
+
+    </div>
+
+    <h4>Description</h4>
+
+    <p>@Model.Description</p>
+
+    <p>
+        <strong>Duration:</strong> @Model.Duration
+    </p>
+
+    <p>
+        <strong>Level:</strong> @Model.Level
+    </p>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Back to Courses
+    </a>
+
+</div>
